@@ -1,0 +1,1 @@
+# friend-always-help
